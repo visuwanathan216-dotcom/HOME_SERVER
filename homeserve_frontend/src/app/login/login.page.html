@@ -1,0 +1,44 @@
+<ion-content class="login-bg">
+
+  <div class="login-container">
+
+    <h2>HomeServe Login</h2>
+
+    <ion-item>
+      <ion-label position="stacked">Name</ion-label>
+      <ion-input #nameInput type="text" placeholder="Enter Name"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Location</ion-label>
+      <ion-input #locationInput type="text" placeholder="Enter Location"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Email</ion-label>
+      <ion-input #emailInput type="email" placeholder="Enter Email"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Phone Number</ion-label>
+      <ion-input #phoneInput type="tel" placeholder="Enter Phone Number"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Password</ion-label>
+      <ion-input #passwordInput type="password" placeholder="Enter Password"></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" color="primary" (click)="login(
+        nameInput.value,
+        locationInput.value,
+        emailInput.value,
+        phoneInput.value,
+        passwordInput.value
+      )">
+      Login
+    </ion-button>
+
+  </div>
+
+</ion-content>
